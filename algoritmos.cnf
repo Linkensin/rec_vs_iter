@@ -1,0 +1,16 @@
+[general]
+bin_dir = bin
+data_dir = random_generated_data
+output_csv = resultados_experimento.csv
+seed = 42
+cpu_core = 2
+cpu_freq_ghz = 3.0
+
+[selection]
+pares = selection_sort_iter:selection_sort_rec
+iteraciones = 100
+min_size = 5000
+max_size = 25000
+input_mode = file
+min_val = 0
+max_val = 1000000
